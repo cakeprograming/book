@@ -1,9 +1,15 @@
+import type { ReactNode } from "react";
+
 export const metadata = {
   title: "Para Beca - Um livro escrito com amor",
-  description: "Um presente especial",
+  description: "Um presente especial minha princes",
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
   return (
     <html lang="pt-BR">
       <head>
