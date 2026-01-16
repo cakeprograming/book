@@ -40,7 +40,8 @@ const RomanticBook = () => {
     "Nosso amor é real"
   ];
 
-  const getPageContent = (page) => {
+  const getPageContent = (page: number) => {
+
     if (page === 1) {
       return (
         <div style={{
